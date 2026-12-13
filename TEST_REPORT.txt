@@ -1,0 +1,23 @@
+﻿
+> backend@1.0.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90mC:/Users/ADITYA/EventTicketBooking/backend[39m
+
+ [32mΓ£ô[39m tests/auth.test.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 860[2mms[22m[39m
+ [32mΓ£ô[39m tests/events.test.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 1496[2mms[22m[39m
+   [32mΓ£ô[39m Events endpoints [2m(4)[22m
+     [33m[2mΓ£ô[22m[39m allows an admin to create an event and rejects non-admin users[33m 543[2mms[22m[39m
+     [33m[2mΓ£ô[22m[39m lists upcoming events and supports searching by category and price range[33m 473[2mms[22m[39m
+ [32mΓ£ô[39m tests/bookings.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 1727[2mms[22m[39m
+   [32mΓ£ô[39m Bookings and seat management [2m(3)[22m
+     [33m[2mΓ£ô[22m[39m books tickets, calculates total price, decreases seats, and lists user bookings[33m 548[2mms[22m[39m
+     [33m[2mΓ£ô[22m[39m rejects invalid ticket counts, exceeding seats, and past events without mutating seats[33m 467[2mms[22m[39m
+     [33m[2mΓ£ô[22m[39m allows admin to add seats and allows booking owner to cancel once before event starts[33m 709[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m3 passed[39m[22m[90m (3)[39m
+[2m      Tests [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+[2m   Start at [22m 15:08:55
+[2m   Duration [22m 2.96s[2m (tests 65%, import 34%, transform 1%)[22m
+
