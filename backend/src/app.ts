@@ -4,6 +4,7 @@ import jwt from 'jsonwebtoken';
 import Database from 'better-sqlite3';
 import { createDb } from './db.js';
 import { createEventsRouter } from './routes/events.js';
+import { createBookingsRouter } from './routes/bookings.js';
 
 const JWT_SECRET = process.env.JWT_SECRET || 'dev-secret-change-me';
 
@@ -71,6 +72,7 @@ export function createApp(db: Database.Database = createDb(':memory:')) {
   });
 
   app.use('/api/events', createEventsRouter(db));
+  app.use('/api', createBookingsRouter(db));
 
   return app;
 }
