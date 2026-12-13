@@ -3,6 +3,7 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import Database from 'better-sqlite3';
 import { createDb } from './db.js';
+import { createEventsRouter } from './routes/events.js';
 
 const JWT_SECRET = process.env.JWT_SECRET || 'dev-secret-change-me';
 
@@ -68,6 +69,8 @@ export function createApp(db: Database.Database = createDb(':memory:')) {
       user: { id: user.id, email: user.email, role: user.role },
     });
   });
+
+  app.use('/api/events', createEventsRouter(db));
 
   return app;
 }
